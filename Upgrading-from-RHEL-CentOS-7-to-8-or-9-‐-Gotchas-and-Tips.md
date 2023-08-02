@@ -62,3 +62,5 @@ _This document is intended for VFX and animation systems engineers to share tips
   - Redshift 3.0
   - Mtoa 4.2
   - Deadline 10.0
+
+- Max PID is 7 digits on 9.x vs 6 digits on 7.x. That might trip up pipeline code that makes assumptions based on 6 digits. Default can be adjusted in `/usr/lib/sysctl.d/50-pid-max.conf`
