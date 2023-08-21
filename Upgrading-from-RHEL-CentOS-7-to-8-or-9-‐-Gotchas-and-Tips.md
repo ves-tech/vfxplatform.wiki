@@ -53,6 +53,12 @@ _This document is intended for VFX and animation systems engineers to share tips
       - RHEL 7 and 8 libicu in EPEL 9
   - prman requires `ncurses-compat-libs` in order to provide the `libtinfo.so.5` shared library.
 
+- Deadline
+  - RHEL 9 users may need to install `libffi.so.6` like the documentation is suggesting: <https://docs.thinkboxsoftware.com/products/deadline/10.3/1_User%20Manual/manual/system-requirements.html#system-requirements-linux-ref-label>
+    - However on AlmaLinux 9, the Alma team kindly built a package for that and they are working on putting it in Epel directly for us.
+      - RPM they built: <https://build.almalinux.org/pulp/content/builds/AlmaLinux-9-x86_64-7210-br/Packages/l/libffi3.1-3.1-32.el9.x86_64.rpm>
+      - The follow-up issue: <https://pagure.io/releng/issue/11630>
+
 - Known production software releases working on RHEL 8 (GNOME) without any special tweaks. \[Used in Production at SHED]
   - Maya 2023
   - Houdini 18.5
