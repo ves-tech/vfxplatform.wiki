@@ -34,6 +34,7 @@ _This document is intended for VFX and animation systems engineers to share tips
 
 - Various packages / software dropped from main EL repo
   - <https://access.redhat.com/documentation/en-us/red_hat_enterprise_linux/9/html-single/considerations_in_adopting_rhel_9/index#removed-packages_assembly_changes-to-packages>
+  - Packages that have been dropped from the main EL repos can be requested in the EPEL repo: https://docs.fedoraproject.org/en-US/epel/epel-package-request/
 
 - Qt 5
   - Qt v5.15.2’s QtWebEngine library does not build out of the box on EL 9. QtWebEngine**requires Python2** and a minor patch to get it to building with GCC11. \[Courtesy of David Aguilar (WDAS)]
