@@ -47,11 +47,7 @@ _This document is intended for VFX and animation systems engineers to share tips
          - \[Neal G - Fedora/CentOS/EPEL] QtWebEngine for EPEL 9 builds with an internal build of Python 2.7 for EPEL 9 backported from Fedora:<https://src.fedoraproject.org/rpms/qt5-qtwebengine/blob/b20253f3ffa06466ebe9e1687036486653ff7be5/f/qt5-qtwebengine.spec>
 
 - RenderMan
-  - The it viewer requires libicu.so.50 which is provided by RHEL 7 but not available as a compatibility package on RHEL 8.
-    - You can create an RPM build for this, turning the RHEL 7 package into a compatibility package for EL8.
-    - There is a plan in place to get thelibicu# compatibility packages into EPEL for broad consumption:
-      - RHEL 7 libicu in EPEL 8
-      - RHEL 7 and 8 libicu in EPEL 9
+  - The it viewer requires libicu.so.50 which is provided by RHEL 7 but requires the libicu50 compatibility package from EPEL on RHEL 8 or RHEL 9.  This package was added to EPEL for VFX studio use by [@carlwgeorge](https://github.com/carlwgeorge) from the [Red Hat CPE team](https://docs.fedoraproject.org/en-US/cpe/).
   - prman requires `ncurses-compat-libs` in order to provide the `libtinfo.so.5` shared library.
 
 - Deadline
