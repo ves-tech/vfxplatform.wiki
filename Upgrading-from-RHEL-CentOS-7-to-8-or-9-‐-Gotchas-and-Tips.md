@@ -5,9 +5,9 @@ _This document is intended for VFX and animation systems engineers to share tips
 
 - PCOIP
   - Audio - Audio will not work with pipewire until RHEL 9.3. There may be a PCOIP-side fix coming from HP sooner. In the meantime use Pulse Audio.
-    - dnf swap --allowerasing pipewire-pulseaudio pulseaudio
-    - /usr/bin/start-pulseaudio-x11 may still be missing
-      - /usr/bin/pulseaudio --start
+    - `dnf swap --allowerasing pipewire-pulseaudio pulseaudio`
+    - `/usr/bin/start-pulseaudio-x11` may still be missing
+      - `/usr/bin/pulseaudio --start`
   - GDM needs to be enabled and running for the lockscreen to work on RHEL 9 when connecting over PCOIP.
 
 - HP ZCentral Remote Boost
@@ -47,12 +47,12 @@ _This document is intended for VFX and animation systems engineers to share tips
          - \[Neal G - Fedora/CentOS/EPEL] QtWebEngine for EPEL 9 builds with an internal build of Python 2.7 for EPEL 9 backported from Fedora:<https://src.fedoraproject.org/rpms/qt5-qtwebengine/blob/b20253f3ffa06466ebe9e1687036486653ff7be5/f/qt5-qtwebengine.spec>
 
 - RenderMan
-  - The it viewer requires libicu.so.50 which is provided by RHEL 7 but requires the libicu50 compatibility package from EPEL on RHEL 8 or RHEL 9.  This package was added to EPEL for VFX studio use by [@carlwgeorge](https://github.com/carlwgeorge) from the [Red Hat CPE team](https://docs.fedoraproject.org/en-US/cpe/).
+  - The it viewer requires `libicu.so.50` which is provided by RHEL 7 but requires the `libicu50` compatibility package from EPEL on RHEL 8 or RHEL 9.  This package was added to EPEL for VFX studio use by [@carlwgeorge](https://github.com/carlwgeorge) from the [Red Hat CPE team](https://docs.fedoraproject.org/en-US/cpe/).
   - prman requires `ncurses-compat-libs` in order to provide the `libtinfo.so.5` shared library.
 
 - Deadline
   - The [vendor documentation](https://docs.thinkboxsoftware.com/products/deadline/10.3/1_User%20Manual/manual/system-requirements.html#system-requirements-linux-ref-label) suggests a manual hack to get a copy of the `libffi.so.6` library.
-  - RHEL 9 users should instead install libffi3.1 from EPEL, which will provide this library.  This package was added to EPEL for VFX studio use by [@jonathanspw](https://github.com/jonathanspw) from the [Alma Infrastructure team](https://wiki.almalinux.org/sigs/Infrastructure.html).
+  - RHEL 9 users should instead install `libffi3.1` from EPEL, which will provide this library.  This package was added to EPEL for VFX studio use by [@jonathanspw](https://github.com/jonathanspw) from the [Alma Infrastructure team](https://wiki.almalinux.org/sigs/Infrastructure.html).
 
 - Known production software releases working on RHEL 8 (GNOME) without any special tweaks. \[Used in Production at SHED]
   - Maya 2023
